@@ -8,9 +8,6 @@ Not everyone can afford a lawyer. HaqSe helps ordinary people in India understan
 >
 > **Live demo:** _coming soon (Vercel)_
 
-![HaqSe home screen](docs/screenshots/home.png)
-<!-- TODO: add a screenshot of the home screen at docs/screenshots/home.png -->
-
 ---
 
 ## Why HaqSe
@@ -28,14 +25,6 @@ Tell HaqSe your problem in your own words. You can type it or speak it. HaqSe th
 5. Walks you through what happens at the court or commission
 6. Checks how strong your case is (strong, medium or weak) and how to make it stronger
 7. Points you to free legal aid when a case is too serious for an app
-
-## Screenshots
-
-| Home | Chat | Letter preview |
-|---|---|---|
-| ![Home](docs/screenshots/home.png) | ![Chat](docs/screenshots/chat.png) | ![Letter](docs/screenshots/letter.png) |
-
-<!-- TODO: take these 3 screenshots on a phone-sized window and save them in docs/screenshots/ -->
 
 ## What it covers (Version 1)
 
